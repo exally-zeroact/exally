@@ -140,6 +140,7 @@ try {
   await 置く();
   await page.evaluate(() => { window.switchSheet(0); window.sel(0, 0, 0, 0); window._AIの表たち = [[['b', 'a', 'c']]]; window.AIの表をシートに入れる(0); });
   await page.waitForTimeout(500);
+  await page.evaluate(() => { window.__知らせ.length = 0; });   /* 「1行 × 3列 入れました」は 数えない（見るのは 取り消しの 知らせ） */
   const P = 'b,a,c,d | b,a,c,d | =SUM(Hyo[a]) | =[@a]*1 | =SUM(Hyo[a]) | 96 | 96 | ';
   T('S4★AIの表 b,a,c＝列名 b,a,c・式は B 列（a）・96★', (await 様子()) === P, await 様子());
   await 戻す();
