@@ -466,6 +466,8 @@ const FILES = [
   ['table-open.test.mjs', '--self-test'],   // ★表の字を開く入口①の中身（関所・書き換え・旗）★
   ['hyou-no-retsu-webkit.mjs'],       // ★表の中で列を足し消し＝列名が追従する（β2a・本物の WebKit）★
   ['hyou-no-midashi-webkit.mjs'],     // ★見出しを打ち替える＝列名と全板の式の字が追従する（β2b・本物の WebKit）★
+  ['hyou-midashi-ikkatsu.test.mjs', '--self-test'],   // ★見出しの 名の決め（全口で共通）と 列名を まとめて 替える（β2e）★
+  ['hyou-midashi-ikkatsu-webkit.mjs'],   // ★置換・AIの表・Webの表で 見出しが 替わっても 列名と 全板の式が 付いてくる（β2e・本物の WebKit）★
   ['hyou-no-namae-webkit.mjs'],       // ★表の名前を替える＝全板の式の字が追従する（β2c・本物の WebKit）★
   ['hyou-midashidake-webkit.mjs'],   // ★見出しだけの 表は 空の 1行を 持つ・行の削除で 1行目を 空で 残す・2表の 行の削除は 断る（β2d・本物の WebKit）★
   ['hyou-shukei-webkit.mjs'],   // ★集計行の 在る 表で 窓の OK を 押しても 集計行を 二重に 書かない・外したら 台ごと しまう・範囲替えは 断る（β2h・本物の WebKit）★
