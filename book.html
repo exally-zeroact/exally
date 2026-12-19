@@ -18397,6 +18397,10 @@ function ctxDelete(){
 function _人の操作の前(なぜ){
   if (!_baselineTaken && typeof BookOpen !== 'undefined' && BookOpen.isOpened()) {
     _baselineTaken = true;
+    /* ★帯の 下書き（d）を 先に 戻す★（2026-12-20 c0g T8 で 実測）＝開いた 本の 最初の 1打ちを 帯で 打つと、
+         下書きの 残った まま 控えを 取り直し、空の マスでは 下書きが「元の 値」に 入って 打った 値が 書き出しから 黙って 落ちた。
+         確定は この 後の setCell が 書く（下書きは 帯の 字に 残る） */
+    if (typeof _打ちかけ前 !== 'undefined' && _打ちかけ前) _下書きを戻す();
     for (var _bi = 0; _bi < sheets.length; _bi++) loadSheetIntoEngine(_bi);
     /* ══ ★★ここで 1回だけ 台を 合わせて 全部 計算し 控えを 取り直します★★ ══（2026-09-25）
          ★★なぜ 要るか（★実物で 出ました★）★★
