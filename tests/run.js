@@ -368,11 +368,17 @@ const FILES = [
   ['keshita-masu.test.mjs', '--self-test'],
   'keshita-xlsb.test.mjs',                      // ★.xlsb で 消した マスは 消せない と 数えて 言う（hairanai ①の4）・窓は 空を （空） と 見せる（12-19 c0j-a2・前は 前の 値が 黙って 残った）
   ['keshita-xlsb.test.mjs', '--self-test'],
+  'xlsb-shiki-no-ue-oto.test.mjs',               // ★.xlsb の 式の マスに 打った 数は 書かずに 数えて 言う・書かなかった 鍵は 全部 印の 門へ（12-20 c0j-c1・前は 打った 数が 黙って 消え 記録8 は 嘘の「直ります」）
+  ['xlsb-shiki-no-ue-oto.test.mjs', '--self-test'],
+  'kaita-masu-shoshiki.test.mjs',               // ★開いた .xlsx で 書いた マスの 画面の 表示形式（日付・%・桁）を 保存で 書く・ファイルの 書式が 標準の マスだけ・書けない 数は 言う（12-20 c0h・前は 2026/8/1 が 46235 で 保存された）
+  ['kaita-masu-shoshiki.test.mjs', '--self-test'],
   'shiki-no-ue.test.mjs',                       // ★開いた .xlsx で 式の マスに 値を 打つと 保存で 式を 外す・calcChain を 外す・共有の式の元/配列は 書かず 数える（12-19 c0j-b・前は <f> が 残り Excel が 計算し直して 打った 値が 消えた）
   ['shiki-no-ue.test.mjs', '--self-test'],
   ['mugen-wo-kakanai.test.mjs', '--self-test'],
   'xlsb-jissuu-no-masu.test.mjs',         // ★.xlsb の 空いた マス・足した 板に RK に 入らない 数（0.123・1e10 等）を 打っても 本が 出る＝記録5（12-18 c0e・前は 投げて 1冊も 出なかった）
   ['xlsb-jissuu-no-masu.test.mjs', '--self-test'],
+  'xlsx-masu-tasu.test.mjs',              // ★開いた .xlsx で ファイルに 無い マスに 打っても 本が 出る（12-20 c0g・前は 投げて 1冊も 出なかった）・打った 箱 以外は 声を 出して 止める
+  ['xlsx-masu-tasu.test.mjs', '--self-test'],
   'xlsb-bangou-zure.test.mjs',            // ★.xlsb で 空いた マスと 在る マスを 1回で 直しても 別の マス・行の 頭を 書き換えない（12-19 c0f・前は 番号が ずれて 黙って 上書き）
   ['xlsb-bangou-zure.test.mjs', '--self-test'],
   'ji-utsushi.test.mjs',                  // ★字の マス（'002'）を Ctrl+D/R・貼り付け・値貼り・置換・フォームで 写しても 字のまま（12-19 c0b-copy・前は 数 2 に なった）
@@ -459,6 +465,7 @@ const FILES = [
   ['naoshite-hozon-webkit.mjs'],  // ★お客さんが 入力値を 直して 書き出せるか★（記録8 で 1冊 出なかった・2026-09-25）
   ['akimasu-ni-utsu-webkit.mjs'],  // ★空いて いる マスに 打って 書き出せるか★（行ごと 無い 所で 1冊も 出なかった・2026-09-26）
   ['obi-shitagaki-hozon-webkit.mjs'],  // ★開いた 本の 最初の 1打ちを 帯で 空の マスに 打っても 書き出しに 入る★（12-20 c0g v5.2・前は 控えに 下書きが 入り 黙って 落ちた）
+  ['xlsx-akimasu-ni-utsu-webkit.mjs'],  // ★開いた .xlsx の 無い マスに 打って 書き出せる・打つ 道 以外は 帯で 止める★（12-20 c0g T8・前は 1冊も 出なかった）
   ['webkit-hashiru.test.mjs'],  // ★どの webkit の 見張りも CI の どこかで 本当に 走るか★（19本中 15本が どこでも 走って いなかった・2026-10-04）
   ['webkit-hashiru.test.mjs', '--self-test'],  //   ＝★webkit.yml から 名簿の 段を 消すと 赤★
   ['kakareta-ji-webkit.mjs'],  //★画面に 描かれた 字（render の fillText）が 実Excel と 同じか★（書式付きの 0 が 描かれて いなかった・2026-10-04）
